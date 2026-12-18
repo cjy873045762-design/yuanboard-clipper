@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="小元画板采集插件官方网站与支持页。拖拽、右键或整页批量嗅探，一键无损采集网页图片与 SVG 矢量图到小元画板。">
+  <title>小元画板采集插件 · YuanBoard Clipper</title>
+  <link rel="icon" type="image/png" href="./icon-128.png">
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: Inter, "Microsoft YaHei", "PingFang SC", system-ui, -apple-system, sans-serif;
+      color: #152344;
+      background: #f8faff;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    a { color: #316ef4; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .shell { width: min(920px, calc(100% - 40px)); margin-inline: auto; }
+    .topbar { background: #fff; border-bottom: 1px solid #e8edf7; }
+    .topbar-inner { height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    .brand { display: flex; align-items: center; gap: 10px; font-size: 18px; font-weight: 700; color: #152344; }
+    .brand img { width: 36px; height: 36px; border-radius: 8px; display: block; }
+    .nav { display: flex; align-items: center; gap: 20px; font-size: 14px; font-weight: 600; }
+    .nav a { color: #42516e; }
+    .nav a:hover { color: #316ef4; text-decoration: none; }
+    .hero { padding: 56px 0 40px; }
+    .eyebrow { color: #316ef4; font-size: 12.5px; font-weight: 700; letter-spacing: .08em; }
+    h1 { font-size: clamp(30px, 4.4vw, 44px); line-height: 1.22; letter-spacing: -.03em; margin: 14px 0 16px; }
+    .lead { color: #546482; font-size: 16px; line-height: 1.8; max-width: 680px; margin: 0; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+    .btn { display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border-radius: 10px; font-size: 14px; font-weight: 650; }
+    .btn-primary { background: #316ef4; color: #fff; }
+    .btn-primary:hover { background: #245edc; text-decoration: none; }
+    .btn-secondary { background: #fff; color: #152344; border: 1px solid #d5e0f5; }
+    .btn-secondary:hover { border-color: #316ef4; text-decoration: none; }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 20px; }
+    .card { background: #fff; border: 1px solid #dce6f7; border-radius: 16px; padding: 24px; }
+    .card h2 { font-size: 18px; margin: 0 0 8px; }
+    .card p { margin: 0; color: #546482; font-size: 14.5px; line-height: 1.75; }
+    .support { margin-top: 24px; background: #edf3ff; border: 1px solid #dce6f7; border-radius: 16px; padding: 24px; }
+    .support h2 { font-size: 18px; margin: 0 0 10px; }
+    .support p { margin: 6px 0; color: #445371; font-size: 14.5px; line-height: 1.75; }
+    .footer { padding: 36px 0 44px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px; color: #7e8ca6; font-size: 13px; }
+    @media (max-width: 680px) { .grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <a class="brand" href="./">
+        <img src="./icon-128.png" alt="小元画板采集插件图标">
+        <span>小元画板采集插件</span>
+      </a>
+      <nav class="nav">
+        <a href="./privacy.html">隐私政策 / Privacy</a>
+        <a href="https://board.yuanworld.top/" target="_blank" rel="noopener noreferrer">小元画板官网</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="hero">
+      <span class="eyebrow">YUANBOARD COMPANION EXTENSION</span>
+      <h1>拖图、右键、整页嗅探<br>一键无损收集素材到小元画板</h1>
+      <p class="lead">
+        小元画板采集插件是「小元画板」桌面客户端（Windows / macOS）的官方浏览器扩展。所有用户主动采集的图片与 SVG 矢量图均仅通过本机回环地址（127.0.0.1）安全导入桌面端画板，不上传至任何第三方服务器。
+      </p>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://board.yuanworld.top/" target="_blank" rel="noopener noreferrer">下载小元画板桌面客户端 ↗</a>
+        <a class="btn btn-secondary" href="./privacy.html">查看隐私政策 (Privacy Policy)</a>
+      </div>
+    </section>
+
+    <section class="grid" aria-label="核心功能">
+      <article class="card">
+        <h2>拖拽浮窗极速收集</h2>
+        <p>按住网页图片或内联 SVG 拖动时，鼠标附近弹出浅色玻璃落区，一键放入当前画板、置顶常用画板或新建画板。</p>
+      </article>
+      <article class="card">
+        <h2>整页批量嗅探与筛选</h2>
+        <p>一键扫描当前页面所有图片与 SVG 矢量素材，支持按类型与尺寸筛选，勾选后自动打组导入画板。</p>
+      </article>
+      <article class="card">
+        <h2>高清原图与格式兼容</h2>
+        <p>优先获取高清原图，支持 PNG / JPG / WEBP / GIF / BMP 原样无损导入、AVIF 无损转换，并完整保留 SVG 矢量文件。</p>
+      </article>
+      <article class="card">
+        <h2>本地配对与来源溯源</h2>
+        <p>首次连接需经桌面端显式点击「允许连接」完成本地配对；每条采集素材自动记录来源网页链接，方便随时回溯。</p>
+      </article>
+    </section>
+
+    <section class="support" id="support">
+      <h2>使用支持与反馈 / Support</h2>
+      <p><strong>前提条件：</strong>本扩展需配合「小元画板」桌面客户端（Windows / macOS）使用，请前往官网 <a href="https://board.yuanworld.top/" target="_blank" rel="noopener noreferrer">https://board.yuanworld.top/</a> 下载安装。</p>
+      <p><strong>技术支持邮箱 / Contact：</strong><a href="mailto:cjy873045762@gmail.com">cjy873045762@gmail.com</a></p>
+      <p><strong>隐私权政策 / Privacy Policy：</strong><a href="./privacy.html">https://cjy873045762-design.github.io/yuanboard-clipper/privacy.html</a></p>
+    </section>
+  </main>
+
+  <footer class="shell footer">
+    <span>© 2026 小元画板 · YuanBoard</span>
+    <a href="./privacy.html">插件隐私政策 / Privacy Policy</a>
+  </footer>
+</body>
+</html>
