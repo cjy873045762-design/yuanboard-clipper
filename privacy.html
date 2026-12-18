@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="小元画板采集插件隐私政策（YuanBoard Clipper Privacy Policy）。说明插件的数据处理范围、本地回环传输与权限用途。">
+  <title>小元画板采集插件 · 隐私政策 / Privacy Policy</title>
+  <link rel="icon" type="image/png" href="./icon-128.png">
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: Inter, "Microsoft YaHei", "PingFang SC", system-ui, -apple-system, sans-serif;
+      color: #152344;
+      background: #f8faff;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    a { color: #316ef4; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .shell { width: min(920px, calc(100% - 40px)); margin-inline: auto; }
+    .topbar { background: #fff; border-bottom: 1px solid #e8edf7; }
+    .topbar-inner { height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    .brand { display: flex; align-items: center; gap: 10px; font-size: 18px; font-weight: 700; color: #152344; }
+    .brand img { width: 36px; height: 36px; border-radius: 8px; display: block; }
+    .nav { display: flex; align-items: center; gap: 20px; font-size: 14px; font-weight: 600; }
+    .nav a { color: #42516e; }
+    .nav a:hover { color: #316ef4; text-decoration: none; }
+    .policy-wrap { padding: 40px 0 60px; }
+    .policy-card { background: #fff; border: 1px solid #dce6f7; border-radius: 20px; padding: 40px 42px; box-shadow: 0 18px 48px rgba(32, 54, 91, .06); }
+    .eyebrow { color: #316ef4; font-size: 12.5px; font-weight: 700; letter-spacing: .08em; }
+    h1 { font-size: clamp(26px, 3.6vw, 36px); line-height: 1.25; letter-spacing: -.03em; margin: 12px 0 10px; }
+    .policy-meta { margin: 0; color: #74839e; font-size: 13.5px; }
+    .policy-lead { margin: 22px 0 8px; color: #3c4c6b; font-size: 15.5px; line-height: 1.85; }
+    .policy-section { margin-top: 26px; }
+    .policy-section h2 { font-size: 19px; margin: 0 0 10px; color: #152344; }
+    .policy-section p, .policy-section li { color: #445371; font-size: 15px; line-height: 1.85; }
+    .policy-section ul { margin: 10px 0 0; padding-left: 20px; }
+    .policy-section li + li { margin-top: 8px; }
+    .policy-section code { padding: 2px 6px; border-radius: 6px; background: #f0f5ff; color: #244899; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 13.5px; }
+    .policy-divider { border: 0; border-top: 1px solid #e5ecf8; margin: 34px 0 12px; }
+    .footer { padding: 0 0 44px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px; color: #7e8ca6; font-size: 13px; }
+    @media (max-width: 680px) { .policy-card { padding: 24px 18px; border-radius: 16px; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <a class="brand" href="./">
+        <img src="./icon-128.png" alt="小元画板采集插件图标">
+        <span>小元画板采集插件</span>
+      </a>
+      <nav class="nav">
+        <a href="./">插件首页</a>
+        <a href="#english-policy">English</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell policy-wrap">
+    <article class="policy-card">
+      <header>
+        <span class="eyebrow">BROWSER EXTENSION PRIVACY POLICY</span>
+        <h1>小元画板采集插件隐私政策</h1>
+        <p class="policy-meta">生效日期：2026-12-18 · 适用扩展：小元画板采集插件（Chrome / Edge）</p>
+      </header>
+
+      <p class="policy-lead">
+        小元画板采集插件（以下简称“本扩展”）是「小元画板」桌面客户端（Windows / macOS）的官方配套浏览器扩展。本扩展遵循最小权限与本地优先原则，以下说明本扩展如何处理您的数据。
+      </p>
+
+      <section class="policy-section">
+        <h2>1. 数据收集与使用范围</h2>
+        <ul>
+          <li><strong>仅在您主动触发时处理</strong>：本扩展仅在您主动拖拽图片、点击右键菜单采集或点击「批量嗅探本页素材」时，读取当前网页中您选中的图片、内联 SVG 矢量图形以及对应来源网页 URL（用于画板内一键回溯原网页）。</li>
+          <li><strong>不收集浏览历史或个人身份信息</strong>：本扩展不会在后台持续记录您的浏览历史，不收集您的账号密码、表单输入、Cookie 明文、地理位置或任何个人身份信息。</li>
+        </ul>
+      </section>
+
+      <section class="policy-section">
+        <h2>2. 数据传输与本地存储</h2>
+        <ul>
+          <li><strong>纯本机回环传输</strong>：您采集的图片、SVG 及来源网页 URL 仅通过本机回环地址（<code>http://127.0.0.1</code>，端口 <code>41680</code> / <code>41682</code>）直接发送至您同一台电脑上运行的小元画板正式版桌面客户端，<strong>不会上传至开发者服务器或任何第三方服务器</strong>。</li>
+          <li><strong>显式本地配对授权</strong>：首次连接桌面客户端时，需由您在桌面端弹窗中明确点击「允许连接」，生成的本地配对令牌仅保存在浏览器的 <code>chrome.storage.local</code> 中。</li>
+          <li><strong>本地偏好设置</strong>：拖拽落区开关、置顶画板槽位、画板使用频次、最近采集记录（最多 20 条）及本地配对令牌均仅存于您本机浏览器存储中，卸载本扩展即可清除。</li>
+        </ul>
+      </section>
+
+      <section class="policy-section">
+        <h2>3. 扩展权限用途说明</h2>
+        <ul>
+          <li><strong>网站访问权限（<code>&lt;all_urls&gt;</code>）</strong>：用于在您浏览的任意素材网站提供拖拽落区、右键采集和整页嗅探，并在后台拉取您主动选中的高清原图。</li>
+          <li><strong>本机回环访问（<code>http://127.0.0.1/*</code>）</strong>：仅用于与本机运行的小元画板桌面客户端通信（检测在线状态、配对授权、获取/新建画板及导入素材）。</li>
+          <li><strong>临时请求头规则（<code>declarativeNetRequestWithHostAccess</code>）</strong>：仅在下载您主动采集的防盗链原图时，临时创建会话规则附加 <code>Referer</code> 请求头，单次下载完成后立即移除，不拦截或修改正常网页流量。</li>
+          <li><strong>右键菜单、本地存储与当前标签页权限（<code>contextMenus</code> / <code>storage</code> / <code>activeTab</code>）</strong>：分别用于提供右键快捷采集菜单、本地保存偏好设置及与当前活动网页交互。</li>
+        </ul>
+      </section>
+
+      <section class="policy-section">
+        <h2>4. 数据共享、出售与第三方追踪</h2>
+        <p>
+          我们不会向任何第三方出售、出租、交易或共享您的任何数据。本扩展不接入任何第三方广告、统计分析或用户行为追踪 SDK，也不加载任何远程执行代码。
+        </p>
+      </section>
+
+      <section class="policy-section">
+        <h2>5. 联系我们</h2>
+        <p>
+          如您对本隐私政策或数据安全有任何疑问，请通过官网 <a href="https://board.yuanworld.top/">https://board.yuanworld.top/</a> 或联系邮箱 <a href="mailto:cjy873045762@gmail.com">cjy873045762@gmail.com</a> 与我们联系。
+        </p>
+      </section>
+
+      <hr class="policy-divider">
+
+      <section class="policy-section" id="english-policy" lang="en">
+        <h2>YuanBoard Clipper Privacy Policy (English)</h2>
+        <p class="policy-meta">Effective Date: 2026-12-18 · Applies to: YuanBoard Clipper (Chrome / Edge Extension)</p>
+        <p>
+          YuanBoard Clipper is the official companion browser extension for the YuanBoard desktop application (Windows &amp; macOS). We respect your privacy and process data strictly on a local-first, user-initiated basis:
+        </p>
+        <ul>
+          <li><strong>User-Initiated Capture Only</strong>: The extension only reads web images, inline SVG elements, and their source page URLs when you explicitly drag an image to the dropzone, use the right-click context menu, or trigger the batch page sniffer.</li>
+          <li><strong>Local Loopback Transfer Only</strong>: Captured assets and source URLs are sent exclusively over local loopback (<code>http://127.0.0.1</code>, ports <code>41680</code> / <code>41682</code>) to the YuanBoard desktop app running on your own computer after you explicitly approve local pairing. No captured images, browsing history, or personal data are ever sent to developer or third-party servers.</li>
+          <li><strong>Local Storage</strong>: Extension preferences, pinned board shortcuts, board usage counts, recent clip entries (up to 20), and local pairing tokens are stored only in <code>chrome.storage.local</code> and removed when you uninstall the extension.</li>
+          <li><strong>Permissions</strong>: Host permissions enable capture across arbitrary design websites and local loopback communication with YuanBoard; <code>declarativeNetRequestWithHostAccess</code> temporarily sets a session <code>Referer</code> header strictly while downloading a user-selected hotlink-protected image and removes the rule immediately afterward; <code>contextMenus</code>, <code>storage</code>, and <code>activeTab</code> support right-click actions, local preferences, and active-tab interaction.</li>
+          <li><strong>No Selling, Tracking, or Remote Code</strong>: We do not sell, rent, or share user data with any third party. The extension contains no ads, no analytics/tracking SDKs, and no remotely hosted executable code.</li>
+          <li><strong>Contact</strong>: For privacy inquiries, email <a href="mailto:cjy873045762@gmail.com">cjy873045762@gmail.com</a> or visit <a href="https://board.yuanworld.top/">https://board.yuanworld.top/</a>.</li>
+        </ul>
+      </section>
+    </article>
+  </main>
+
+  <footer class="shell footer">
+    <span>© 2026 小元画板 · YuanBoard</span>
+    <a href="./">返回插件首页</a>
+  </footer>
+</body>
+</html>
